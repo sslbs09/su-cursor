@@ -1,0 +1,2 @@
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:thumbnail="@drawable/look1" android:settingsActivity="studio.neatb.sucursor.Home"/>

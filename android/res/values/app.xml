@@ -1,0 +1,12 @@
+<resources>
+    <string name="name">su-cursor</string>
+    <color name="sky">#1C1B30</color>
+    <style name="App" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/sky</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#00000000</item>
+        <item name="android:colorAccent">#FFB6CE</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

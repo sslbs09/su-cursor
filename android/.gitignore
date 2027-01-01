@@ -1,0 +1,14 @@
+/build/
+/.gradle/
+local.properties
+*.apk
+*.apks
+*.idsig
+*.p12
+*.jks
+*.keystore
+*.password
+*.pem
+*.key
+*.so
+*.aab

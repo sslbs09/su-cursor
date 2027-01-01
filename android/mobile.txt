@@ -1,0 +1,86 @@
+pet|随行小狐狸|Pocket fox|おともキツネ|Petit renard|Zorrito|꼬마 여우
+help|帮助与反馈|Help & feedback|ヘルプ・ご意見|Aide et contact|Ayuda y contacto|도움말 및 의견
+makeModel|自制模型教程|Model guide|モデルの作り方|Créer un modèle|Crear modelos|모델 제작 가이드
+guideMissing|请启用系统 WebView，或在 GitHub 查看 docs/ModelPacks.md。|Enable Android WebView or read docs/ModelPacks.md on GitHub.|WebView を有効にするか、GitHub で docs/ModelPacks.md を開いてください。|Activez WebView ou ouvrez docs/ModelPacks.md sur GitHub.|Activa WebView o abre docs/ModelPacks.md en GitHub.|WebView를 활성화하거나 GitHub의 docs/ModelPacks.md를 확인하세요.
+exportLog|导出最近日志|Export recent logs|最近のログを保存|Exporter le journal|Exportar registro|최근 로그 내보내기
+exportInfo|遇到问题时，导出日志并说明复现步骤，发给 Neatb。仅记录最近的运行事件和故障类别，保存后由你决定是否发送。|Export a log and tell Neatb how to reproduce the problem. It lists recent app events and error categories. You choose whether to send it.|最近の動作とエラーの種類を保存します。送信は任意です。Neatb に送る場合は再現手順を添えてください。|Enregistrez les événements récents et les types d’erreurs. Si vous envoyez ce journal à Neatb, décrivez les étapes pour reproduire le problème.|Guarda los eventos recientes y tipos de error. Si envías el registro a Neatb, incluye los pasos para reproducir el fallo.|최근 앱 동작과 오류 유형을 저장해요. Neatb에게 보내고 싶다면 문제 재현 방법을 함께 적어 주세요.
+logSaved|日志已保存，可自行查看或发送。|Log saved. Review or send it when ready.|ログを保存しました。確認後、必要に応じて送信してください。|Journal enregistré. Vous pouvez le consulter ou l’envoyer.|Registro guardado. Puedes revisarlo o enviarlo.|로그를 저장했어요. 확인하거나 직접 보낼 수 있어요.
+logError|日志保存失败，请检查剩余空间或换个位置。|Could not save. Check free space or choose another location.|保存できません。空き容量を確認するか、別の保存先を選んでください。|Échec de l’enregistrement. Vérifiez l’espace libre ou changez de dossier.|No se pudo guardar. Revisa el espacio o elige otra carpeta.|저장할 수 없어요. 여유 공간을 확인하거나 다른 폴더를 선택하세요.
+mail|邮箱|Email|メール|E-mail|Correo|이메일
+copy|复制|Copy|コピー|Copier|Copiar|복사
+copied|已复制|Copied|コピーしました|Copié|Copiado|복사했어요
+localData|数据存在哪儿？|Where is my data?|データの保存場所|Où sont mes données ?|¿Dónde están mis datos?|데이터는 어디에 있나요?
+storageNote|设置、模型副本和最近 80 条运行记录保存在本机应用专属空间。卸载前请保留模型原件。检查更新时只向 GitHub 请求版本信息，日志不会自动发送。|Settings, model copies and up to 80 recent events stay in private app storage. Keep your original models before uninstalling. Update checks request release details from GitHub. Logs are never sent automatically.|設定、モデルのコピー、直近 80 件の履歴は端末のアプリ専用領域に保存します。削除前にモデルの原本を保管してください。更新確認は GitHub から配布情報を取得し、ログは自動送信しません。|Réglages, copies des modèles et 80 événements récents restent sur votre appareil. Gardez vos modèles d’origine avant de désinstaller. La recherche de mises à jour demande la version à GitHub. Aucun journal n’est envoyé automatiquement.|Los ajustes, las copias de modelos y los últimos 80 eventos se guardan en el dispositivo. Conserva los originales antes de desinstalar. Las consultas de actualización solicitan la versión a GitHub. Los registros no se envían automáticamente.|설정, 모델 사본과 최근 이벤트 80개를 기기의 앱 전용 공간에 보관해요. 삭제하기 전에 모델 원본을 챙겨 주세요. 업데이트 확인 시 GitHub에서 버전 정보만 받고 로그는 자동 전송하지 않아요.
+updateAlerts|新版本提醒|Update alerts|更新のお知らせ|Alertes de mise à jour|Avisos de versión|새 버전 알림
+alertsInfo|开启后，打开应用时每 24 小时最多查一次 GitHub。有新版才提醒，下载和安装由你确认。|When enabled, the app checks GitHub on open at most once every 24 hours. Only new versions prompt you. You choose when to download and install.|オンにすると、起動時に 24 時間に 1 回まで GitHub を確認します。新版がある場合のみお知らせします。ダウンロードとインストールは手動です。|Si activé, l’appli vérifie GitHub à l’ouverture, au plus une fois par 24 h. Elle signale les nouvelles versions. Vous choisissez quand télécharger et installer.|Al activarlo, la app consulta GitHub al abrirse como máximo una vez cada 24 h. Solo avisa si hay una versión nueva. Tú eliges cuándo descargar e instalar.|켜면 앱을 열 때 24시간에 한 번만 GitHub를 확인해요. 새 버전이 있을 때만 알려 드리며, 다운로드와 설치는 직접 선택해요.
+reviewNotice|要查看新版本的大小和下载选项吗？|View the size and download options?|サイズとダウンロード方法を確認しますか？|Voir la taille et les options de téléchargement ?|¿Ver el tamaño y las opciones de descarga?|용량과 다운로드 옵션을 확인할까요?
+viewUpdate|查看更新|View update|更新を見る|Voir la mise à jour|Ver actualización|업데이트 보기
+play|互动|Play|遊ぶ|Jeux|Jugar|놀이
+home|桌面|Home|ホーム|Écran|Inicio|홈
+looks|今日穿搭|Outfits|今日の衣装|Tenues|Conjuntos|오늘의 의상
+gestures|亲密动作|Affection|甘える|Câlins|Mimos|애교
+toys|玩具|Toys|おもちゃ|Jouets|Juguetes|장난감
+notice|轻点互动，拖动换位置，长按收起|Tap to play, drag to move, hold to hide|タップで遊ぶ・ドラッグで移動・長押しで終了|Touchez, déplacez ou maintenez pour fermer|Toca, arrastra o mantén para cerrar|탭하여 놀기 · 드래그로 이동 · 길게 눌러 종료
+stop|关闭悬浮宠|Stop floating pet|表示を終了|Arrêter|Cerrar|플로팅 종료
+blocked|当前设备无法开启悬浮宠|Floating pet unavailable on this device|この端末では表示できません|Superposition indisponible|Ventana no disponible|이 기기에서는 사용할 수 없어요
+wall|动态壁纸|Live wallpaper|ライブ壁紙|Fond animé|Fondo animado|라이브 배경
+wallBody|在主屏上点一点，小狐狸就会跑过来。触摸响应取决于手机桌面。|Tap the home screen to call your fox. Touch support depends on your launcher.|ホーム画面をタップすると走ってきます。反応はホームアプリによって異なります。|Touchez l’écran d’accueil pour l’appeler. Selon votre lanceur.|Toca tu pantalla de inicio para llamarla. Depende de tu lanzador.|홈 화면을 터치하면 달려와요. 런처마다 다를 수 있어요.
+preview|预览壁纸|Preview|プレビュー|Aperçu|Vista previa|미리보기
+noPaper|本机没有可用的动态壁纸选择器|No live wallpaper picker available|ライブ壁紙に対応していません|Fond animé indisponible|Fondo animado no disponible|라이브 배경을 지원하지 않아요
+float|悬浮小狐狸|Floating pet|フロート表示|Renard flottant|Mascota flotante|플로팅 펫
+pass|点按穿透|Tap through|タッチ透過|Transparent|Dejar pasar|터치 통과
+chase|跟手跑|Chase|追いかける|Poursuite|Perseguir|따라 달리기
+drag|手动拖动|Drag|ドラッグ|Déplacer|Arrastrar|드래그
+invite|逗它跑|Play once|一度遊ぶ|Jouer une fois|Jugar una vez|한 번 놀기
+quietInfo|点按和滑动可穿过狐狸。遇到点不动的按钮，回这里点「暂时隐藏」。允许通知后也能在通知栏里隐藏和恢复。|Taps and swipes pass through. If a button is blocked, tap Hide here. Enable notifications for quick access to Hide and Show.|タップとスワイプを通します。押せないときはここで「一時非表示」を選んでください。通知でも切り替えられます。|Les gestes passent à travers. Si un bouton est bloqué, touchez Masquer ici. Activez les notifications pour un accès rapide.|Los gestos pasan a través. Si un botón no responde, pulsa Ocultar aquí. Activa las notificaciones para acceder más rápido.|탭과 스와이프가 통과해요. 버튼이 눌리지 않으면 여기서 ‘잠시 숨기기’를 누르세요. 알림을 켜면 바로 숨기거나 표시할 수 있어요.
+passInfo|点按和滑动可穿过狐狸。遇到点不动的按钮，展开通知点「暂时隐藏」。想互动就点「逗它跑」。|Taps and swipes pass through. If a button is blocked, tap Hide in the notification. Tap Play once to interact.|タップとスワイプを通します。押せないボタンがあれば通知の「一時非表示」を、遊ぶときは「一度遊ぶ」をタップ。|Les gestes passent à travers. Si un bouton est bloqué, touchez Masquer dans la notification. Pour jouer, touchez Jouer une fois.|Los gestos pasan a través. Si un botón no responde, pulsa Ocultar en la notificación. Para jugar, pulsa Jugar una vez.|탭과 스와이프가 통과해요. 버튼이 눌리지 않으면 알림에서 ‘잠시 숨기기’를, 놀려면 ‘한 번 놀기’를 누르세요.
+chaseInfo|从狐狸身上划开，它就跟着指尖跑。点它会撒娇。其他位置照常操作。配合动态壁纸，主屏也能直接跟手。|Swipe from the fox to lead her, or tap to cuddle. Other touches go to your app. With live wallpaper she also follows on Home.|キツネからスワイプすると指を追い、タップで甘えます。他の場所は普段どおり。ライブ壁紙ならホーム画面でも追います。|Glissez depuis le renard pour le guider, touchez-le pour un câlin. Ailleurs, vos gestes passent. Le fond animé permet le suivi sur l’accueil.|Desliza desde el zorro para guiarlo o tócalo para mimarlo. El resto de la pantalla funciona igual. En Inicio usa el fondo animado.|여우에서 손가락을 밀면 따라오고 톡 누르면 애교를 부려요. 나머지 화면은 평소처럼 쓸 수 있어요. 홈에서는 라이브 배경을 켜세요.
+passNotice|触摸穿透中 · 挡住按钮时可暂时隐藏|Tap through · Hide if a button is covered|タッチ透過中・ボタンに重なったら一時非表示|Toucher traversant · Masquez si besoin|Toques activos · Oculta si tapa un botón|터치 통과 중 · 버튼을 가리면 잠시 숨기세요
+inviteNotice|收起通知栏，15 秒内从粉圈里的狐狸身上划开|Close notifications and swipe from the pink ring within 15s|通知を閉じて15秒以内にピンクの輪からスワイプ|Fermez le volet et glissez du cercle rose sous 15 s|Cierra el panel y desliza desde el círculo rosa en 15 s|알림을 닫고 15초 안에 분홍 원에서 밀어 보세요
+chaseNotice|从狐狸身上划开，带它跑一圈|Swipe from the fox to lead her|キツネからスワイプして遊ぶ|Glissez depuis le renard pour jouer|Desliza desde el zorro para jugar|여우에서 손가락을 밀어 보세요
+go|开启悬浮宠|Start|開始|Démarrer|Activar|시작
+here|回到主屏或切换应用即可看到。轻点撒娇，拖动换位置，长按收起。|Go home or switch apps. Tap to cuddle, drag to move, hold to dismiss.|他のアプリでタップして遊ぶ。ドラッグで移動、長押しで終了。|Changez d’appli. Touchez pour jouer, faites glisser pour déplacer et maintenez pour fermer.|Cambia de app. Toca para jugar, arrastra para mover o mantén para cerrar.|다른 앱에서 짧게 탭해 놀고 드래그해 이동해요. 길게 누르면 종료돼요.
+allow|允许显示在其他应用上层|Allow overlay|重ねて表示を許可|Autoriser la superposition|Permitir superposición|다른 앱 위에 표시 허용
+touch|轻点或划动，让她跟着指尖跑|Tap or slide to lead her|タップやスワイプで追いかけてくるよ|Touchez ou glissez pour la guider|Toca o desliza para guiarla|톡 누르거나 손가락을 따라 달려요
+full|全屏玩耍|Full screen|全画面|Plein écran|Pantalla completa|전체 화면
+small|返回|Back|戻る|Retour|Volver|뒤로
+hintBall|按住毛线球，甩手抛出去|Drag and release the yarn ball|毛糸玉をドラッグして投げよう|Faites glisser et lancez la pelote|Arrastra y suelta el ovillo|털실 공을 끌었다 놓아 던져요
+hintRub|轻轻来回挠肚子|Stroke her belly gently|おなかを優しくなでてね|Caressez-lui le ventre|Acaricia su barriga|배를 살살 쓰다듬어요
+cal|圣诞装在 12 月 25 日开放|Available on December 25|12 月 25 日限定|Disponible le 25 décembre|Disponible el 25 de diciembre|12월 25일에 만나요
+fur|毛色|Fur|毛色|Pelage|Pelaje|털 색
+auto|随装扮|Original|衣装別|Auto|Auto|자동
+confirm|确定|OK|OK|OK|Aceptar|확인
+reset|回到中间|Center|中央に戻る|Recentrer|Centrar|가운데
+follow|撒娇贴贴|Cuddles|甘える|Câlins|Mimos|애교
+badge|手指跟随|Follow touch|指を追う|Suivi tactile|Seguir dedo|손가락 따라가기
+shelf|模型库|Models|モデル|Modèles|Modelos|모델
+packPreview|预览|Preview|プレビュー|Aperçu|Vista previa|미리 보기
+openPack|从手机选择 .supack 或 .foxpack|Open a .supack or .foxpack file|.supack / .foxpack ファイルを選ぶ|Choisir un fichier .supack ou .foxpack|Elegir un archivo .supack o .foxpack|.supack 또는 .foxpack 파일 선택
+sample|离线示例|Offline examples|サンプル|Exemples hors ligne|Ejemplos sin conexión|오프라인 예제
+copyOnly|只移除应用内的副本，原文件会保留。|Only the app’s copy will be removed. The original file stays on your phone.|アプリ内のコピーのみ削除します。元のファイルは残ります。|Seule la copie de l’appli sera supprimée. L’original sera conservé.|Solo se quitará la copia de la app. Se conserva el archivo original.|앱의 사본만 삭제해요. 원본은 그대로 남아요.
+badPack|无法读取模型，请选有效的 .supack 或 .foxpack，最大 1 MiB。|Choose a valid .supack or .foxpack up to 1 MiB.|1 MiB 以下の正しい .supack か .foxpack を選んでください。|Choisissez un fichier .supack ou .foxpack valide de 1 Mio maximum.|Elige un .supack o .foxpack válido de hasta 1 MiB.|유효한 .supack 또는 .foxpack 파일을 선택하세요. 최대 1 MiB예요.
+packFull|模型库已满 32 份，先移出一份再导入。|32 models saved. Remove one before importing another.|32 件保存済みです。1 件削除してください。|32 modèles enregistrés. Retirez-en un pour continuer.|Ya hay 32 modelos. Quita uno antes de importar otro.|모델 32개가 저장되어 있어요. 하나를 지워 주세요.
+noPicker|找不到系统文件选择器。|No system file picker available.|ファイル選択画面を開けません。|Sélecteur de fichiers indisponible.|No hay selector de archivos.|파일 선택기를 열 수 없어요.
+removeError|无法移出，请先切换到其他模型。|Switch to another model before removing this one.|他のモデルに切り替えてから削除してください。|Changez de modèle avant de le retirer.|Cambia de modelo antes de quitarlo.|다른 모델로 바꾼 뒤 삭제하세요.
+cancelUpdate|关闭|Close|閉じる|Fermer|Cerrar|닫기
+retryCheck|重新检查|Retry|再確認|Réessayer|Reintentar|다시 확인
+checking|正在检查 GitHub 上的安卓版本…|Checking Android releases on GitHub…|GitHub の Android 版を確認中…|Recherche de la version Android sur GitHub…|Buscando la versión de Android en GitHub…|GitHub에서 Android 버전을 확인 중이에요…
+currentBuild|已是最新版本。|You’re up to date.|最新版です。|Votre version est à jour.|Tienes la última versión.|최신 버전이에요.
+availableBuild|发现新版本|Update available|新しいバージョン|Mise à jour disponible|Nueva versión|새 버전
+downloadBuild|下载更新|Download|ダウンロード|Télécharger|Descargar|다운로드
+downloading|正在下载|Downloading|ダウンロード中|Téléchargement|Descargando|다운로드 중
+noRelease|GitHub 暂时没有可用的安卓发行包。|No Android release is available on GitHub yet.|GitHub に Android 版の公開リリースがありません。|Aucune version Android disponible sur GitHub.|Todavía no hay versión de Android en GitHub.|아직 GitHub에 Android 배포판이 없어요.
+checkError|连接不到 GitHub，请检查网络后重试。|Can’t reach GitHub. Check your connection and retry.|GitHub に接続できません。通信環境を確認してください。|GitHub est inaccessible. Vérifiez votre connexion.|No se puede conectar a GitHub. Revisa tu conexión.|GitHub에 연결할 수 없어요. 네트워크를 확인하세요.
+downloadError|下载未完成，请检查网络和可用空间。|Download incomplete. Check your connection and free space.|ダウンロードできません。通信と空き容量を確認してください。|Téléchargement incomplet. Vérifiez le réseau et l’espace libre.|Descarga incompleta. Revisa la conexión y el espacio libre.|다운로드하지 못했어요. 네트워크와 저장 공간을 확인하세요.
+notVerified|更新包校验失败，已停止安装。|Update verification failed. Installation stopped.|更新の検証に失敗したため、インストールを中止しました。|Vérification échouée. Installation arrêtée.|Error de verificación. Se detuvo la instalación.|업데이트 검증에 실패해 설치를 중지했어요.
+verifiedBuild|校验通过，可安装|Verified. Ready to install|検証済み・インストール可能|Vérifié. Prêt à installer|Verificado. Listo para instalar|검증 완료 · 설치 가능
+installBuild|安装更新|Install update|更新をインストール|Installer|Instalar|업데이트 설치
+confirmBuild|请在系统窗口确认更新。|Confirm the update in Android’s installer.|システム画面で更新を確認してください。|Confirmez dans la fenêtre Android.|Confirma en el instalador de Android.|Android 설치 화면에서 확인하세요.
+needSource|要安装这个版本，请在系统设置里允许来自 su-cursor 的安装请求。|To install this update, allow installation from su-cursor in Android settings.|Android の設定で su-cursor からのインストールを許可してください。|Autorisez les installations de su-cursor dans Android.|Permite instalaciones desde su-cursor en Ajustes de Android.|Android 설정에서 su-cursor의 앱 설치를 허용하세요.
+cancelledBuild|已取消安装，当前版本仍可用。|Installation cancelled. Your current version is unchanged.|更新をキャンセルしました。現在の版を引き続き使えます。|Installation annulée. Version actuelle conservée.|Instalación cancelada. Se conserva la versión actual.|설치를 취소했어요. 현재 버전을 계속 쓸 수 있어요.
+installError|系统未完成安装，请检查安装权限和可用空间。|Android couldn’t install the update. Check permissions and free space.|インストールできません。権限と空き容量を確認してください。|Échec de l’installation. Vérifiez les autorisations et l’espace libre.|Android no pudo instalar. Revisa los permisos y el espacio libre.|설치하지 못했어요. 권한과 저장 공간을 확인하세요.
+autoFull|全屏时自动隐藏|Hide in fullscreen|全画面で自動的に隠す|Masquer en plein écran|Ocultar a pantalla completa|전체 화면에서 자동 숨김
+hidePet|暂时隐藏|Hide|一時非表示|Masquer|Ocultar|잠시 숨기기
+resumePet|恢复显示|Show|再表示|Afficher|Mostrar|다시 표시
+fullNotice|全屏时已隐藏，退出全屏后自动恢复|Hidden in fullscreen · Returns on exit|全画面中は非表示です。終了すると戻ります|Masqué en plein écran. Retour automatique à la sortie.|Oculto a pantalla completa. Volverá al salir.|전체 화면에서 숨김 · 종료하면 다시 표시돼요
+pausedNotice|悬浮宠已隐藏，点「恢复显示」接它回来|Hidden · Tap Show to bring her back|非表示中。「再表示」で戻ります|Masqué · Touchez Afficher pour le retrouver|Oculto · Toca Mostrar para que vuelva|숨김 상태 · 다시 표시를 누르면 돌아와요

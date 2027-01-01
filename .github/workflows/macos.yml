@@ -1,0 +1,35 @@
+name: macOS Universal
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - runner: macos-15
+            cpu: arm64
+          - runner: macos-15-intel
+            cpu: x86_64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check the native CPU
+        run: test "$(uname -m)" = "${{ matrix.cpu }}"
+      - name: Compile, sign, unpack and test the app
+        run: bash mac/build-mac.sh
+      - name: Save the tested bundle
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: su-cursor-macOS-checked-on-${{ matrix.cpu }}
+          path: build/mac.*/su-cursor-macOS-Universal.zip
+          if-no-files-found: error
+          retention-days: 7

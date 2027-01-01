@@ -1,0 +1,65 @@
+﻿随行小狐狸  /  su-cursor  ·  41.2.0
+Neatb  ·  Windows 10 / 11 x64
+X  @xsxsslbs    B 站  新手星    1598184627@qq.com
+
+从这里开始
+  解压到自己能保存文件的文件夹，双击 su-cursor.exe。
+  左键点任务栏通知区域的小狐狸打开设置。找不到就先点向上的小箭头。
+  中键暂停或继续，右键打开快捷菜单，在底部选择退出。
+  在设置里按 Ctrl + L，随时更换语言。
+
+第一次和它玩
+  把鼠标移到桌面中间。右键托盘狐狸，打开「动作」，选「抱住不放」。
+  停下来等它把爪子搭好。轻轻移开，它会松爪，接着跟你走。
+  试试「摸肚子」。等它侧躺后，在肚皮上轻轻来回移动，不用按键。
+  玩毛线球时，在桌面空白处拖动再松开。右键收起。点击会传给下方窗口。
+
+设置里的快捷键
+  F1  跟随与显示    调大小、距离和跟随速度
+  F2  动作与玩具    试试撒娇动作，挑一件玩具
+  F3  造型          换毛色，调体型，分享 .sulook 造型文件
+  F4  偏好          更换语言和主题，开启音效
+  F5  衣橱巡演      预览服装动作，按 Esc 返回
+
+  F6  狐狸与服装      导入 Examples 文件夹的 .supack，预览后点「使用」
+  F7  检查更新        从 sslbs09/su-cursor 获取正式版，确认后下载、安装并重启
+
+  F8  衣橱            选择内置服装，点击缩略图换装
+  F9  帮助与反馈      导出最近日志、联系 Neatb、看自制教程、设置更新提醒
+
+  日志在 su-cursor.ini.recent，最多 128 条时间和事件类型。导出的 TXT 由你自行发送。
+  更新提醒默认关闭。开启后，独立版启动时每 24 小时最多查询 GitHub 一次。
+  新版由你确认后才下载和安装。离线教程请打开 Docs\Start.html。
+
+  模型库支持 32 份外部模型。点预览旋转，空格换姿势，选内置狐狸恢复。
+  Luna 是额外的狐狸，Lily 是给苏苏洛穿的薄荷铃兰。自定义模型存放在 SuPacks。
+  在衣橱选择任意内置服装也会回到原来的狐狸。
+
+手动换版本时从托盘退出旧程序。将旧目录里的 su-cursor.ini、SuPacks、SuColors 文件夹和
+自定义翻译 su-cursor.ini.lang.txt 一起带过去。使用开机启动时，先关掉，
+移动文件夹后再重新开启。
+
+Quick start
+  Extract the ZIP into a writable folder. Run su-cursor.exe.
+  Left-click the fox in the Windows notification area for settings.
+  Middle-click to pause or resume. Right-click for actions, outfits and Exit.
+  Press Ctrl + L in settings for Language.
+  Try Play & toys → Snug hug. Keep the pointer still, then move to release.
+  For Belly rub, wait for the fox to roll over, then stroke without clicking.
+  Play on a clear part of your desktop. Clicks reach the window underneath.
+  F6 opens Foxes & outfits. Import a .supack from Examples, preview and Apply.
+  F7 checks GitHub for stable updates. Confirm to download and restart.
+  F8 opens the Wardrobe. Choose a built-in outfit to switch back.
+  F9 opens Help & feedback. Export the last 128 events, contact Neatb, or open Docs\Start.html.
+  Share the exported TXT yourself. Optional reminders check GitHub at launch at most once per 24 hours.
+  Downloads and installation always need your confirmation.
+  When moving to a new folder keep su-cursor.ini, SuPacks, SuColors and any su-cursor.ini.lang.txt.
+  Turn off launch at startup before moving the folder and enable it again afterwards.
+
+Language   ·   語言   ·   言語   ·   언어   ·   Langue   ·   Idioma
+  日本語     トレイのキツネを左クリック → Ctrl + L → 日本語
+  한국어     트레이의 여우를 왼쪽 클릭 → Ctrl + L → 한국어
+  Français  Cliquez sur le renard de la zone de notification → Ctrl + L → Français
+  Español   Pulsa el zorro del área de notificación → Ctrl + L → Español
+
+https://x.com/xsxsslbs

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>su-cursor</title>
+<link rel="stylesheet" href="Panel.css">
+<script defer src="Labels.js"></script>
+<script defer src="Panel.js"></script>
+</head>
+<body>
+<main id="app">
+<header>
+  <div class="brand"><img src="Mark.png" alt="" width="38" height="38">
+    <div><b>SU-PET</b> <span id="badge"></span><div id="by"></div></div>
+  </div>
+  <label class="lang"><span id="globe"></span>Language <select id="language" aria-label="Language"></select></label>
+  <div id="controls"></div>
+</header>
+<aside>
+  <div class="row name"><strong id="name"></strong><i class="status"></i><button id="coat"></button></div>
+  <div id="scene">
+    <div class="orbit"></div><div class="stars"></div><div class="ground"></div>
+    <div class="shadow"></div><div id="stage" tabindex="0" role="button"></div>
+    <button id="turn"></button>
+  </div>
+  <div class="row" id="tour"></div>
+  <div class="grid g4" id="looks"></div>
+  <footer><small id="footer"></small><button id="quit"></button></footer>
+</aside>
+<section>
+  <nav id="pages" aria-label="Settings"></nav>
+  <div id="body"></div>
+</section>
+<div id="toast" role="status"></div>
+</main>
+</body></html>

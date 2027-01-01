@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="studio.neatb.sucursor" android:versionCode="41207" android:versionName="41.2.0-preview.7">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-feature android:name="android.software.live_wallpaper" android:required="false"/>
+    <application android:theme="@style/App" android:icon="@mipmap/ic_launcher"
+        android:label="@string/name" android:allowBackup="false" android:usesCleartextTraffic="false"
+        android:extractNativeLibs="false" android:supportsRtl="true">
+        <activity android:name=".Home" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".Updates" android:exported="false" android:theme="@android:style/Theme.Material.Dialog.NoActionBar"
+            android:configChanges="keyboardHidden|orientation|screenSize"/>
+        <receiver android:name=".Updates$Result" android:exported="false"/>
+        <service android:name=".SkyPaper" android:exported="true"
+            android:label="@string/name" android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter><action android:name="android.service.wallpaper.WallpaperService"/></intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+        </service>
+        <service android:name=".Floating" android:exported="false" android:stopWithTask="false"
+            android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started animated pet overlay with optional touch-through and finger play, visible across apps until dismissed."/>
+        </service>
+    </application>
+</manifest>
