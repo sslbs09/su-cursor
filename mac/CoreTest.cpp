@@ -104,8 +104,10 @@ int main(int argc,char** argv){
         }
     }
     Version current{},other{};
-    assert(releaseNumber("41.2.0",current)&&releaseNumber("v41.10.0",other)&&other>current);
-    for(auto bad:{"","1.2.3-beta","v41..2","v1.2.3.4","x2.3.4","999999999999.2.0"})assert(!releaseNumber(bad,other));
+    assert(releaseNumber("1.0",current)&&releaseNumber("v1.0.0",other)&&other==current);
+    assert(releaseNumber("v1.0.1",other)&&other>current);
+    assert(releaseNumber("1.2",current)&&releaseNumber("v1.10",other)&&other>current);
+    for(auto bad:{"","1.2.3-beta","v1..2","v1","v1.0.","v1.0-rc","v1.2.3.4","x2.3.4","999999999999.2.0"})assert(!releaseNumber(bad,other));
     assert(argc==3);
 #ifdef __APPLE__
     checkFiles(argv[1],argv[2]);

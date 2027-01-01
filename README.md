@@ -12,7 +12,7 @@
 
 ## 下载
 
-| 系统 | 下载 41.2.0 | 打开菜单 |
+| 系统 | 下载 1.0 | 打开菜单 |
 |---|---|---|
 | Windows 10 / 11 x64 | [便携版](https://github.com/sslbs09/su-cursor/releases/latest/download/su-cursor-Windows-x64.zip) | 任务栏托盘里的小狐狸 |
 | macOS 12 及以上 · Apple 芯片和 Intel | [Universal 预览版](https://github.com/sslbs09/su-cursor/releases/latest/download/su-cursor-macOS-Universal.zip) · [使用与编译](mac/README.md) | 菜单栏里的粉色 S |
@@ -44,7 +44,7 @@
 
 ![跟随与显示](docs/images/follow.png)
 
-## Windows 41.2.0 新增
+## Windows 1.0 新增
 
 - **设置面板** 把跟随、衣橱、动作与玩具、造型、偏好分成五页。左侧可以拖动看背面，点缩略图换装。深色与浅色主题都能跟着衣服变换强调色。
 - **F8 衣橱** 可直接挑服装、试专属动作。按 F5 巡演只在预览里展示。

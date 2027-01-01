@@ -165,7 +165,7 @@ function style(){
     card(row(btn('phrase',tr('专属短句'))+inputColor('粒子色','accent',s.accent)+btn('defaultFeedback',tr('恢复共用'),false,'',fixed)+btn('importStyle',tr('导入'))+btn('exportStyle',tr('导出'))));
 }
 function more(){
-  return head('偏好与系统','<small>su-cursor 41.2.0 · macOS · Neatb</small>'+btn('help',tr('帮助与反馈')+'  F9'))+
+  return head('偏好与系统','<small>su-cursor 1.0 · macOS · Neatb</small>'+btn('help',tr('帮助与反馈')+'  F9'))+
     card(grid(toggle('Wait','忙碌等待')+toggle('SmallMenu','菜单避让')+toggle('Volume','音量响应'),'triggers g3')+
       row(toggle('Sound','动作音效')+div('flex',slider('Gain','音效音量',s.Gain,0,100,'%')))+
       row(toggle('Effects','光效')+pick('主题','Theme',['经典','闪电','火花','冰晶','冲击波','残影','星尘'],s.Theme)))+
@@ -176,7 +176,7 @@ function more(){
       row(btn('models',tr('狐狸与服装'),'','hanger')+btn('update',tr('检查更新'),false,'reset')));
 }
 function support(){
-  return head('帮助与反馈','<small>su-cursor 41.2.0 · macOS · Neatb</small>'+btn('page:4',tr('返回')))+
+  return head('帮助与反馈','<small>su-cursor 1.0 · macOS · Neatb</small>'+btn('page:4',tr('返回')))+
     card(div('note',tr('本机日志说明'))+
       row(btn('exportLog',tr('导出最近日志'),true)+btn('issues','GitHub Issues'))+
       row(btn('mail','1598184627@qq.com')+btn('copyMail',tr('复制邮箱')))+

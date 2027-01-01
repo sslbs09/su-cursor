@@ -3,7 +3,8 @@ $ErrorActionPreference='Stop'
 $root=(Resolve-Path -LiteralPath $BuildRoot).Path
 $info=[Diagnostics.FileVersionInfo]::GetVersionInfo((Join-Path $root 'bin\su-cursor.exe'))
 if($info.ProductName -ne 'su-cursor' -or $info.OriginalFilename -ne 'su-cursor.exe'){throw 'Product resource missing'}
-$tag="v$($info.FileMajorPart).$($info.FileMinorPart).$($info.FileBuildPart)"
+$tag="v$($info.FileMajorPart).$($info.FileMinorPart)"
+if($info.FileBuildPart -gt 0){$tag+=".$($info.FileBuildPart)"}
 $name='su-cursor-Windows-x64.zip'
 $zip=Get-Item -LiteralPath (Join-Path $root $name)
 $hash=(Get-FileHash -Algorithm SHA256 -LiteralPath $zip.FullName).Hash.ToLowerInvariant()

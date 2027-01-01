@@ -6,7 +6,7 @@ set -euo pipefail
 version="$1"
 size="$2"
 signature="$3"
-[[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 2
+[[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]] || exit 2
 [[ "$size" =~ ^[1-9][0-9]*$ ]] || exit 2
 [[ "$signature" =~ ^[a-zA-Z0-9+/]{86}==$ ]] || exit 2
 cat <<XML

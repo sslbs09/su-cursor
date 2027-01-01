@@ -1,6 +1,6 @@
 # su-cursor · Sussurro
 
-[简体中文](README.md) · Windows 10 / 11 x64 · macOS 12+ · Android 8+ · 41.2.0
+[简体中文](README.md) · Windows 10 / 11 x64 · macOS 12+ · Android 8+ · 1.0
 
 Sussurro follows the pointer, trots as you speed up and curls up to sleep when you take a break.
 

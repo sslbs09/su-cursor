@@ -1,4 +1,4 @@
-# su-cursor · macOS 41.2.0
+# su-cursor · macOS 1.0
 
 macOS 12 及以上　·　Apple 芯片和 Intel 共用一个 `su-cursor.app`
 
@@ -81,7 +81,7 @@ export SU_SPARKLE_ROOT="$HOME/Tools/Sparkle"
 bash mac/build-mac.sh
 ```
 
-脚本读取更新公钥，嵌入框架，为最终 ZIP 和 `appcast.xml` 签名并复验。在 `sslbs09/su-cursor` 的同一份 `v41.2.0` 正式发行中附上这两个文件。版本号取自 `mac/Info.plist` 的两个版本字段。下次发行同时更新两个字段和标签。启用 Sparkle 后，手动检查使用签名更新源。可选的启动提醒只查询 GitHub 发行信息。参见 [Sparkle 设置](https://sparkle-project.org/documentation/customization/)。
+脚本读取更新公钥，嵌入框架，为最终 ZIP 和 `appcast.xml` 签名并复验。在 `sslbs09/su-cursor` 的同一份 `v1.0` 正式发行中附上这两个文件。版本号取自 `mac/Info.plist` 的两个版本字段。下次发行同时更新两个字段和标签。启用 Sparkle 后，手动检查使用签名更新源。可选的启动提醒只查询 GitHub 发行信息。参见 [Sparkle 设置](https://sparkle-project.org/documentation/customization/)。
 
 ## 桌宠联动
 

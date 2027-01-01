@@ -69,7 +69,7 @@ namespace SuCursor {
             var backup=Path.Combine(dir,"Previous.exe");
             if(Directory.Exists(dir))throw new InvalidOperationException("Use an empty test path");
             Directory.CreateDirectory(dir);
-            string tag="v"+version;
+            string tag="v"+Release.Display(version);
             var url="https://github.com/"+Release.Repo+"/releases/download/"+tag+"/"+Release.AssetName;
             var digest=Release.Digest(data);
             string manifest=new JavaScriptSerializer().Serialize(new {tag_name=tag,draft=false,prerelease=false,
@@ -80,8 +80,11 @@ namespace SuCursor {
             var real=Release.Parse(File.ReadAllText(manifestPath),old);
             Test(real.Version==release.Version && real.Url==url && real.Size==data.Length && real.Hash.ToUpperInvariant()==digest,"fallback file");
             Test(Release.Parse(manifest,version)==null && Release.Parse(manifest,new Version(99,0,0))==null,"no downgrade");
-            Test(Release.ReadVersion("v41.10")>Release.ReadVersion("41.2.0"),"numeric comparison");
-            Reject(()=>Release.ReadVersion("v41.2.0-beta.1"));
+            Test(Release.ReadVersion("v1.10")>Release.ReadVersion("1.2.0"),"numeric comparison");
+            Test(Release.ReadVersion("v1.0")==Release.ReadVersion("1.0.0"),"short tag");
+            Test(Release.Display(Release.ReadVersion("1.0.0"))=="1.0","product version");
+            Test(Release.Display(Release.ReadVersion("1.0.1"))=="1.0.1","patch version");
+            Reject(()=>Release.ReadVersion("v1.0-beta.1"));
             Reject(()=>Release.Parse(manifest.Replace("false","true"),old));
             Reject(()=>Release.Parse(manifest.Replace("github.com/","github.com.evil/"),old));
             Reject(()=>Release.Parse(manifest.Replace("sha256:",""),old));

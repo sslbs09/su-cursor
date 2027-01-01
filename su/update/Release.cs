@@ -31,6 +31,9 @@ namespace SuCursor {
         internal Release(Version version, string url, string hash, long size) {
             Version=version; Url=url; Hash=hash; Size=size;
         }
+        internal static string Display(Version version) {
+            return version.ToString(version.Build > 0 ? 3 : 2);
+        }
         internal static Version ReadVersion(string tag) {
             if (!Regex.IsMatch(tag ?? "", @"\Av?(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})(\.(0|[1-9][0-9]{0,4}))?\z"))
                 throw new InvalidDataException("tag");

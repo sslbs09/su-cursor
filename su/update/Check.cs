@@ -61,7 +61,7 @@ namespace SuCursor {
             var accent=light?Color.FromArgb(0,107,113):Color.FromArgb(111,223,213);
             heading.SetBounds(24,21,460,42);heading.Font=new Font(Font.FontFamily,16,FontStyle.Bold);heading.ForeColor=accent;
             version.SetBounds(25,70,462,29);info.SetBounds(25,111,458,74);
-            version.Text="su-cursor  "+host.version+"     /     "+Release.Repo;
+            version.Text="su-cursor  "+Release.Display(host.version)+"     /     "+Release.Repo;
             bar.SetBounds(29,192,451,5);
             foreach(var button in new[]{close,go}){
                 button.FlatStyle=FlatStyle.Flat;button.FlatAppearance.BorderSize=0;
@@ -90,9 +90,9 @@ namespace SuCursor {
                 update=await Task.Run(()=>Release.Latest(host.version));
                 host.Report(update==null?LocalEvent.NoUpdate:LocalEvent.NewVersion);
                 if(update==null)
-                    Status(T("已是最新版本","Up to date","最新版です","À jour","Al día","최신 버전입니다"),"su-cursor  "+host.version,Retry());
+                    Status(T("已是最新版本","Up to date","最新版です","À jour","Al día","최신 버전입니다"),"su-cursor  "+Release.Display(host.version),Retry());
                 else
-                    Status(T("发现新版本","Update available","新しいバージョン","Nouvelle version","Nueva versión","업데이트 가능")+"   "+update.Version,
+                    Status(T("发现新版本","Update available","新しいバージョン","Nouvelle version","Nueva versión","업데이트 가능")+"   "+Release.Display(update.Version),
                            T("安装时会重启随行小狐狸，保留设置、模型和色板。","The fox will restart. Your settings, models and palettes stay in place.","設定、モデル、配色を保持して再起動します。","Redémarrage avec vos réglages, modèles et couleurs.","Se reiniciará conservando ajustes, modelos y colores.","설정, 모델, 색상을 유지한 채 다시 시작합니다。"),
                            T("下载并安装","Download and install","ダウンロードして適用","Télécharger et installer","Descargar e instalar","다운로드 및 설치"));
             }catch(Exception e){Failure(e);}
@@ -127,7 +127,7 @@ namespace SuCursor {
                     ()=>BeginInvoke((Action)(()=>heading.Text=T("正在重启小狐狸","Restarting","再起動中","Redémarrage","Reiniciando","다시 시작 중")))));
                 installing=false;
                 if(ok){Close();return;}
-                Status(T("已恢复旧版本","Previous version restored","復元しました","Version restaurée","Versión restaurada","이전 버전 복원"),"su-cursor  "+host.version,"");go.Visible=false;
+                Status(T("已恢复旧版本","Previous version restored","復元しました","Version restaurée","Versión restaurada","이전 버전 복원"),"su-cursor  "+Release.Display(host.version),"");go.Visible=false;
             }catch(Exception e){if(bar.Value<100||e is InvalidDataException||e is WebException)installing=false;Failure(e);}
         }
         [STAThread]
